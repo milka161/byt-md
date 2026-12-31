@@ -1,5 +1,5 @@
 {
-  "name": "byt-md",
+  "name": "byt-md-en",
   "version": "1.3.0",
   "description": "WhatsApp multi-device bot with plugins, picture cards, games and a local dashboard",
   "main": "index.js",
@@ -9,19 +9,20 @@
   },
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "@whiskeysockets/baileys": "7.0.0-rc.9",
+    "@whiskeysockets/baileys": "7.3.1",
     "node-webpmux": "^3.1.7",
     "pino": "^10.3.1",
     "qrcode-terminal": "^0.12.0",
-    "sharp": "^0.34.5"
+    "sharp": "0.35.6"
   },
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=20.9"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/milka161/byt-md.git"
+    "url": "git+https://github.com/milka161/byt-md.git",
+    "directory": "english"
   },
   "author": "milka161",
   "private": true

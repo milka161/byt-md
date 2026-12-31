@@ -1,0 +1,181 @@
+# Just add your own questions: category|level 1-3|question|correct|wrong|wrong|wrong
+geo|1|Which country is the largest in the world by area?|Russia|Canada|China|USA
+geo|1|In which country is the ruined city of Machu Picchu?|Peru|Mexico|Bolivia|Chile
+geo|2|Which city is the capital of Australia?|Canberra|Sydney|Melbourne|Perth
+geo|2|Which city is the capital of Turkey?|Ankara|Istanbul|Izmir|Antalya
+geo|2|Which city is the capital of Canada?|Ottawa|Toronto|Montreal|Vancouver
+geo|3|Which city is the capital of New Zealand?|Wellington|Auckland|Christchurch|Hamilton
+geo|2|How many states does Austria have?|9|7|8|16
+geo|2|Which lake is the deepest in the world?|Lake Baikal|Caspian Sea|Lake Tanganyika|Lake Superior
+geo|1|Which desert covers a large part of North Africa?|Sahara|Gobi|Kalahari|Atacama
+geo|2|How many countries does Germany border?|9|7|8|11
+geo|3|Which of these countries lies completely inside another country?|Lesotho|Luxembourg|Bhutan|Paraguay
+geo|2|Which mountain is the highest in the United Kingdom?|Ben Nevis|Snowdon|Scafell Pike|Slieve Donard
+geo|2|Which mountain is the highest in Africa?|Kilimanjaro|Mount Kenya|Table Mountain|Toubkal
+geo|1|Through which of these cities does the Seine flow?|Paris|Lyon|Marseille|Brussels
+geo|3|Which of these capitals is the furthest north?|Reykjavík|Helsinki|Oslo|Stockholm
+geo|2|Which city lies on two continents?|Istanbul|Athens|Cairo|Moscow
+geo|3|Which country has the most time zones if you count overseas territories?|France|Russia|USA|China
+geo|2|Which US state is the smallest by area?|Rhode Island|Delaware|Connecticut|Hawaii
+geo|3|Which sea does not border any country?|Sargasso Sea|Dead Sea|Red Sea|Baltic Sea
+geo|2|Which country is the only one with a flag that is not four-sided?|Nepal|Bhutan|Switzerland|Sri Lanka
+history|1|In which year did the Berlin Wall fall?|1989|1987|1990|1991
+history|1|Which ship sank in 1912 after hitting an iceberg?|Titanic|Lusitania|Bismarck|Britannic
+history|2|Who was the second person to walk on the Moon in 1969?|Buzz Aldrin|Michael Collins|Yuri Gagarin|Alan Shepard
+history|2|Which city was buried when Vesuvius erupted in 79 AD?|Pompeii|Carthage|Troy|Sparta
+history|2|Who was the first president of the United States?|George Washington|Thomas Jefferson|John Adams|Benjamin Franklin
+history|2|In which year did the First World War begin?|1914|1912|1916|1918
+history|3|Which war ended in 1648 with the Peace of Westphalia?|Thirty Years' War|Seven Years' War|Hundred Years' War|War of the Spanish Succession
+history|3|Which war is considered the shortest in history at about 40 minutes?|Anglo-Zanzibar War|Falklands War|Football War|Six-Day War
+history|2|Which wall did the Romans build across northern England?|Hadrian's Wall|Limes|Aurelian Walls|Offa's Dyke
+history|3|Who lived closer in time to the Moon landing than to the building of the Great Pyramid?|Cleopatra|Tutankhamun|Ramesses II|Nefertiti
+history|2|Which country gave the Statue of Liberty to the USA?|France|United Kingdom|Spain|Italy
+history|2|What was the currency of Italy before the euro?|Lira|Peseta|Franc|Escudo
+history|3|In which year did the Soviet Union collapse?|1991|1989|1993|1986
+history|3|Which US president was in office the longest?|Franklin D. Roosevelt|Ronald Reagan|Abraham Lincoln|Dwight D. Eisenhower
+history|1|Which people built the pyramids of Giza?|Egyptians|Romans|Greeks|Maya
+history|3|Which invention made Johannes Gutenberg famous in Europe around 1450?|Printing with movable type|Gunpowder|Compass|Mechanical clock
+history|3|What was the name of the first artificial satellite in space?|Sputnik 1|Explorer 1|Vostok 1|Apollo 1
+science|1|Which planet is the largest in our solar system?|Jupiter|Saturn|Neptune|Uranus
+science|2|Which planet is the hottest in our solar system on average?|Venus|Mercury|Mars|Jupiter
+science|1|What is the chemical symbol for gold?|Au|Go|Ag|Gd
+science|2|Which gas makes up most of our air?|Nitrogen|Oxygen|Carbon dioxide|Argon
+science|2|What is the largest organ of the human body?|Skin|Liver|Lungs|Intestine
+science|2|About how many bones does an adult human have?|206|156|312|426
+science|3|Which bone is the smallest in the human body?|Stirrup|Anvil|Kneecap|Ulna
+science|2|About how long does light take from the Sun to the Earth?|8 minutes|8 seconds|8 hours|1 second
+science|3|Which metal is liquid at room temperature?|Mercury|Lead|Tin|Sodium
+science|2|Which element is a diamond made of?|Carbon|Silicon|Calcium|Aluminium
+science|2|What is the smallest prime number?|2|1|3|0
+science|3|Which blood type is the universal donor for red blood cells?|O negative|AB positive|A negative|B positive
+science|3|Which temperature is the same in Celsius and Fahrenheit?|-40 degrees|0 degrees|-18 degrees|-100 degrees
+science|1|What do you call animals that only eat plants?|Herbivores|Carnivores|Omnivores|Insectivores
+science|2|What is measured with the Richter scale?|Earthquakes|Wind force|Loudness|Air pressure
+science|3|Which planet in our solar system has the shortest days?|Jupiter|Mercury|Earth|Mars
+science|2|Which vitamin does the body make with the help of sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+science|3|Who came up with the general theory of relativity?|Albert Einstein|Isaac Newton|Max Planck|Niels Bohr
+science|2|How many chambers does the human heart have?|4|2|3|6
+science|3|What does an ornithologist study?|Birds|Ears|Rocks|Insects
+nature|1|Which animal is the largest on Earth?|Blue whale|African elephant|Whale shark|Giant squid
+nature|2|How many hearts does an octopus have?|3|1|2|8
+nature|2|Which animal is the fastest on land?|Cheetah|Lion|Pronghorn|Greyhound
+nature|2|Which bird can fly backwards?|Hummingbird|Swallow|Swift|Sparrow
+nature|3|Which shape is the poop of wombats?|Cube|Ball|Spiral|Star
+nature|2|Which mammal can really fly and not just glide?|Bat|Flying squirrel|Colugo|Sugar glider
+nature|2|What do you call a group of wolves?|Pack|Herd|Swarm|Flock
+nature|3|What colour is the skin of a polar bear under its fur?|Black|White|Pink|Grey
+nature|2|How many legs does a spider have?|8|6|10|12
+nature|3|In which animal do the males give birth?|Seahorse|Penguin|Kangaroo|Platypus
+nature|2|Which mammal lays eggs?|Platypus|Beaver|Koala|Otter
+nature|2|What do koalas eat almost exclusively?|Eucalyptus leaves|Bamboo|Fruit|Insects
+nature|3|Which tree loses its needles in winter?|Larch|Spruce|Fir|Pine
+nature|3|What is a banana from a botanical point of view?|Berry|Nut|Stone fruit|Legume
+nature|2|What do bees collect to make honey?|Nectar|Resin|Wax|Sand
+nature|3|What is a baby deer called?|Fawn|Calf|Kid|Joey
+nature|3|What is a baby kangaroo called?|Joey|Cub|Foal|Pup
+film|1|What is the name of the young wizard with the lightning scar on his forehead?|Harry Potter|Ron Weasley|Draco Malfoy|Neville Longbottom
+film|1|What colour is the pill that Neo takes in "The Matrix"?|Red|Blue|Green|White
+film|2|What does Walter White teach at the start of "Breaking Bad"?|Chemistry|Physics|Biology|Maths
+film|2|Who directed "Pulp Fiction"?|Quentin Tarantino|Martin Scorsese|David Fincher|Guy Ritchie
+film|2|Who played the Joker in "The Dark Knight"?|Heath Ledger|Joaquin Phoenix|Jared Leto|Jack Nicholson
+film|2|In which town do the Simpsons live?|Springfield|Quahog|South Park|Shelbyville
+film|1|Which animal is Nemo in the Pixar film?|Clownfish|Blue tang|Goldfish|Pufferfish
+film|2|What is the name of the villain with the glove full of stones in "Avengers: Infinity War"?|Thanos|Loki|Ultron|Hela
+film|3|Who composed the music for "Interstellar"?|Hans Zimmer|John Williams|Ennio Morricone|Howard Shore
+film|3|Which film was the first one not in English to win the Oscar for Best Picture?|Parasite|Roma|Crouching Tiger, Hidden Dragon|The Lives of Others
+film|2|What is the name of the dragon in "The Hobbit"?|Smaug|Drogon|Falkor|Norbert
+film|2|What is the name of the continent where most of "Game of Thrones" takes place?|Westeros|Middle-earth|Tamriel|Narnia
+film|2|Which Netflix series is set in the German small town of Winden?|Dark|Barbarians|How to Sell Drugs Online (Fast)|1899
+film|2|Which mask do the robbers wear in "Money Heist"?|Salvador Dalí|Guy Fawkes|Pablo Picasso|Anonymous clown
+film|2|What is the name of Mr. Krabs' restaurant in "SpongeBob"?|Krusty Krab|Chum Bucket|Golden Clam|Bikini Burger
+film|3|In which anime does Monkey D. Luffy look for the greatest treasure?|One Piece|Naruto|Bleach|Dragon Ball
+film|2|Which object does Light Yagami use in the anime "Death Note"?|Notebook|Sword|Mask|Playing card
+film|2|Who plays Jack Sparrow in "Pirates of the Caribbean"?|Johnny Depp|Orlando Bloom|Brad Pitt|Hugh Jackman
+film|3|Which actor was the original voice of Darth Vader?|James Earl Jones|David Prowse|Alec Guinness|Morgan Freeman
+music|1|Which city did the Beatles come from?|Liverpool|London|Manchester|Dublin
+music|2|Which band released "Bohemian Rhapsody"?|Queen|Pink Floyd|Led Zeppelin|The Who
+music|2|What was the name of the singer of Nirvana?|Kurt Cobain|Dave Grohl|Eddie Vedder|Chris Cornell
+music|2|How many strings does a normal guitar have?|6|4|5|8
+music|2|How many keys does a normal piano have?|88|76|64|100
+music|3|Which composer went deaf and still kept writing?|Beethoven|Mozart|Bach|Schubert
+music|2|What is Eminem's real name?|Marshall Mathers|Curtis Jackson|Shawn Carter|Calvin Broadus
+music|2|Which country does the band ABBA come from?|Sweden|Norway|Denmark|Finland
+music|2|Which band won the Eurovision Song Contest in 2021?|Måneskin|Kalush Orchestra|Lordi|Go_A
+music|2|Who won the Eurovision Song Contest for Austria in 2014?|Conchita Wurst|Udo Jürgens|Cesár Sampson|Nathan Trent
+music|3|Who reached number 1 in the USA with "Rock Me Amadeus"?|Falco|Peter Schilling|Opus|Nena
+music|3|Which instrument was Jimi Hendrix famous for?|Electric guitar|Bass|Drums|Organ
+music|2|Which Michael Jackson album is considered the best-selling of all time?|Thriller|Bad|Dangerous|Off the Wall
+music|2|What is the name of the masked French duo behind "One More Time"?|Daft Punk|Justice|Air|Cassius
+gaming|1|What is the name of Nintendo's plumber with the red cap?|Mario|Luigi|Wario|Toad
+gaming|1|Which monster explodes in Minecraft when it gets close to you?|Creeper|Zombie|Enderman|Skeleton
+gaming|2|What do you build a Nether portal from in Minecraft?|Obsidian|Bedrock|Netherrack|Diamond
+gaming|2|In which fictional city is GTA V set?|Los Santos|Vice City|Liberty City|San Fierro
+gaming|2|What is the name of the princess in "The Legend of Zelda"?|Zelda|Link|Peach|Epona
+gaming|2|Which Pokémon has number 25 in the Pokédex?|Pikachu|Bulbasaur|Charmander|Eevee
+gaming|3|Which game has sold the most copies worldwide?|Minecraft|GTA V|Wii Sports|Fortnite
+gaming|2|What is the name of the witcher you play in "The Witcher 3"?|Geralt|Vesemir|Lambert|Dandelion
+gaming|2|Which studio developed "Half-Life" and "Portal"?|Valve|Blizzard|id Software|Bethesda
+gaming|2|Who programmed the first version of Minecraft?|Markus Persson|Gabe Newell|John Carmack|Jens Bergensten
+gaming|3|What is the name of the AI that sends you through the test chambers in "Portal"?|GLaDOS|SHODAN|Cortana|HAL 9000
+gaming|2|How many players start in a normal round of Fortnite Battle Royale?|100|50|60|150
+gaming|2|How many players does a team have in League of Legends?|5|4|6|3
+gaming|3|Which country does the inventor of Tetris come from?|Russia|Japan|USA|Poland
+gaming|3|What was the name of Sony's first home console?|PlayStation|Dreamcast|Saturn|Walkman
+gaming|3|Which series is set in regions like Skyrim and Morrowind?|The Elder Scrolls|Dark Souls|Dragon Age|Gothic
+tech|1|What does "WWW" stand for?|World Wide Web|World Web Window|Wide World Web|Web Wide World
+tech|2|How many bits are in a byte?|8|4|16|10
+tech|1|Which company is behind the Android operating system?|Google|Samsung|Apple|Nokia
+tech|2|Which colours does a screen mix?|Red, green, blue|Red, yellow, blue|Cyan, magenta, yellow|Black, white, grey
+tech|2|In which year did the first iPhone come out?|2007|2005|2009|2010
+tech|2|What is the name of the Linux mascot, a penguin?|Tux|Pingu|Skipper|Bit
+tech|3|Who wrote the first Linux kernel?|Linus Torvalds|Richard Stallman|Bill Gates|Dennis Ritchie
+tech|2|Which of these endings belongs to a picture file?|.png|.mp3|.exe|.csv
+tech|3|What does "CPU" stand for?|Central Processing Unit|Computer Power Unit|Core Program Utility|Central Print Unit
+tech|3|What does the HTTP error 404 mean?|Page not found|Access forbidden|Server overloaded|Redirect
+tech|3|Who built the Z3, one of the first working computers in the world?|Konrad Zuse|Alan Turing|Charles Babbage|John von Neumann
+tech|2|Which company bought WhatsApp in 2014?|Facebook|Google|Apple|Microsoft
+tech|2|Which number is binary 101 when you write it in decimal?|5|3|6|101
+sport|1|How many players of a football (soccer) team are on the pitch at kick-off?|11|10|9|12
+sport|2|In which country did the 2014 football World Cup take place?|Brazil|South Africa|Russia|Argentina
+sport|3|Who scored the winning goal in the 2014 World Cup final?|Mario Götze|Thomas Müller|Miroslav Klose|Toni Kroos
+sport|2|How many rings does the Olympic symbol have?|5|4|6|7
+sport|2|About how long is a marathon?|42.2 km|40 km|45 km|50 km
+sport|3|How many points is a touchdown in American football without the extra point?|6|7|3|5
+sport|2|In which sport is there a score called an "albatross"?|Golf|Tennis|Sailing|Badminton
+sport|2|From which number do you usually count down in darts?|501|180|1001|250
+sport|3|Which country won the first football World Cup in 1930?|Uruguay|Brazil|Italy|Argentina
+sport|2|What is the name of the tennis tournament on grass in London?|Wimbledon|Roland Garros|US Open|Australian Open
+sport|3|Who holds the 100 metre world record with 9.58 seconds?|Usain Bolt|Carl Lewis|Tyson Gay|Yohan Blake
+sport|2|Which belt colour do you wear in judo with the first dan?|Black|Brown|Green|Blue
+food|1|Which fruit is guacamole made from?|Avocado|Lime|Cucumber|Olive
+food|2|What is tofu made from?|Soybeans|Chickpeas|Rice|Wheat
+food|2|Which country does feta with protected origin come from?|Greece|Turkey|Bulgaria|Cyprus
+food|2|Which spice is the most expensive by weight?|Saffron|Vanilla|Cardamom|Cinnamon
+food|2|What is the main ingredient of hummus?|Chickpeas|Lentils|White beans|Sesame
+food|2|Which meat is a real Wiener schnitzel made from?|Veal|Pork|Turkey|Chicken
+food|3|Which nut is in classic marzipan?|Almond|Hazelnut|Walnut|Pistachio
+food|3|What makes chillies hot?|Capsaicin|Caffeine|Piperine|Menthol
+food|2|Which city does the Sachertorte come from?|Vienna|Salzburg|Munich|Budapest
+food|3|Which food practically never goes bad if it is stored dry and airtight?|Honey|Milk|Bread|Butter
+food|2|Which grain is classic popcorn made from?|Corn|Wheat|Rice|Barley
+language|2|Which language has the most native speakers in the world?|Mandarin Chinese|English|Spanish|Hindi
+language|2|Which language is spoken in Brazil?|Portuguese|Spanish|Brazilian|French
+language|2|What does the Japanese word "karaoke" roughly mean?|Empty orchestra|Loud singing|Happy night|Crooked voice
+language|3|What do you call a word that reads the same forwards and backwards?|Palindrome|Anagram|Synonym|Homonym
+language|2|Which word is spelled correctly?|Rhythm|Rythm|Rhythem|Rhytm
+language|2|Which word is spelled correctly?|Necessary|Neccessary|Necesary|Neccesary
+language|3|What is the plural of "ox"?|Oxen|Oxes|Oxi|Ox
+language|2|Who wrote "Romeo and Juliet"?|William Shakespeare|Charles Dickens|Oscar Wilde|Christopher Marlowe
+language|3|Who wrote "The Metamorphosis", in which a man wakes up as a giant insect?|Franz Kafka|Hermann Hesse|Thomas Mann|Stefan Zweig
+language|2|What does "carpe diem" mean?|Seize the day|Rest in peace|I came, I saw|Through the night
+curious|3|Which animal is the national animal of Scotland?|Unicorn|Sheep|Sea eagle|Badger
+curious|3|What colour were carrots in Europe often before the 17th century?|Purple and yellow|Bright orange|Blue|Black and white
+curious|2|How many dots does a normal dice have in total?|21|18|20|24
+curious|2|What do opposite sides of a normal dice add up to?|7|6|8|5
+curious|3|How many squares does a chessboard have?|64|72|81|100
+curious|3|Which month has 28 days?|All of them|Only February|None|February and March
+curious|2|Which chess piece may jump over others?|Knight|Bishop|Rook|Queen
+curious|3|What is the fear of spiders called?|Arachnophobia|Claustrophobia|Acrophobia|Agoraphobia
+curious|2|How many cards does a standard deck have without jokers?|52|48|54|36
+curious|3|Which of these numbers does not exist in classic European roulette?|37|0|36|13
+curious|3|How many years of marriage does a golden wedding celebrate?|50|25|40|60
