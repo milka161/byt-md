@@ -18,6 +18,9 @@ The bot comes in two languages. Both folders are complete, take the one you want
 
 The style follows the well-known MD bots (Levanter, GataBot-MD, TheMystic-Bot-MD). The code is its own, nothing was copied from them.
 
+<p align="center"><img src="assets/whatsapp.png" width="100%" alt="Screenshots from WhatsApp: menu with buttons, category list, quiz, weather and Bitcoin price"></p>
+<p align="center"><sub>The German version in WhatsApp on Android</sub></p>
+
 <p align="center"><img src="assets/cards.png" width="90%" alt="Sample cards: leaderboard, tic-tac-toe, connect four, profile and ship"></p>
 
 ## Before you start

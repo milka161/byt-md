@@ -2,6 +2,8 @@
 
 Der komplette Bot auf Deutsch: Menü, Antworten, Bildkarten, Quizfragen und Dashboard. Die englische Version liegt in [../english](../english).
 
+<p align="center"><img src="../assets/whatsapp.png" width="100%" alt="Screenshots aus WhatsApp: Menü mit Buttons, Kategorien, Quiz, Wetter und Bitcoin-Kurs"></p>
+
 <p align="center"><img src="../assets/cards-de.png" width="90%" alt="Beispielkarten: Rangliste, Tic-Tac-Toe, Vier gewinnt, Profil und Ship"></p>
 
 ## Bevor du startest
