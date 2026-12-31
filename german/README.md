@@ -6,6 +6,8 @@ Der komplette Bot auf Deutsch: Menü, Antworten, Bildkarten, Quizfragen und Dash
 
 <p align="center"><img src="../assets/cards-de.png" width="90%" alt="Beispielkarten: Rangliste, Tic-Tac-Toe, Vier gewinnt, Profil und Ship"></p>
 
+<p align="center"><img src="../assets/dashboard.png" width="90%" alt="Dashboard im Browser: Befehle pro Tag, beliebteste Befehle und Live-Log"></p>
+
 ## Bevor du startest
 
 - Der Bot verbindet sich über [Baileys](https://github.com/WhiskeySockets/Baileys). Das ist keine offizielle WhatsApp-Schnittstelle, WhatsApp kann Nummern dafür sperren. Nimm eine Nummer, auf die du verzichten kannst.

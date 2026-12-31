@@ -23,6 +23,9 @@ The style follows the well-known MD bots (Levanter, GataBot-MD, TheMystic-Bot-MD
 
 <p align="center"><img src="assets/cards.png" width="90%" alt="Sample cards: leaderboard, tic-tac-toe, connect four, profile and ship"></p>
 
+<p align="center"><img src="assets/dashboard.png" width="90%" alt="Dashboard in the browser: commands per day, most popular commands and a live log"></p>
+<p align="center"><sub>The dashboard in your browser</sub></p>
+
 ## Before you start
 
 - It connects through [Baileys](https://github.com/WhiskeySockets/Baileys), which is not an official WhatsApp API. WhatsApp can block numbers that use it. Take a number you can live without.
