@@ -1,0 +1,16 @@
+node_modules/
+auth/
+tmp/
+data.json
+banner/
+cache/
+names.json
+names.json.tmp
+data.json.tmp
+*.log
+staedte/*
+!staedte/README.md
+.env
+*.kaputt-*
+.DS_Store
+Thumbs.db

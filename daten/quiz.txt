@@ -1,0 +1,181 @@
+# Eigene Fragen einfach dazuschreiben: Kategorie|Stufe 1-3|Frage|richtig|falsch|falsch|falsch
+geo|1|Welcher ist der flächenmäßig größte Staat der Erde?|Russland|Kanada|China|USA
+geo|1|In welchem Land steht die Ruinenstadt Machu Picchu?|Peru|Mexiko|Bolivien|Chile
+geo|2|Welche Stadt ist die Hauptstadt von Australien?|Canberra|Sydney|Melbourne|Perth
+geo|2|Welche Stadt ist die Hauptstadt der Türkei?|Ankara|Istanbul|Izmir|Antalya
+geo|2|Welche Stadt ist die Hauptstadt von Kanada?|Ottawa|Toronto|Montreal|Vancouver
+geo|3|Welche Stadt ist die Hauptstadt von Neuseeland?|Wellington|Auckland|Christchurch|Hamilton
+geo|2|Wie viele Bundesländer hat Österreich?|9|7|8|16
+geo|2|Welcher See ist der tiefste der Welt?|Baikalsee|Kaspisches Meer|Tanganjikasee|Bodensee
+geo|1|Welche Wüste bedeckt einen großen Teil von Nordafrika?|Sahara|Gobi|Kalahari|Atacama
+geo|2|An wie viele Staaten grenzt Deutschland?|9|7|8|11
+geo|3|Welcher dieser Staaten liegt komplett innerhalb eines anderen Staates?|Lesotho|Luxemburg|Bhutan|Paraguay
+geo|2|Welcher Berg ist der höchste in Deutschland?|Zugspitze|Watzmann|Feldberg|Brocken
+geo|2|Welcher Berg ist der höchste in Afrika?|Kilimandscharo|Mount Kenya|Tafelberg|Atlas
+geo|1|Durch welche dieser Städte fließt die Seine?|Paris|Lyon|Marseille|Brüssel
+geo|3|Welche dieser Hauptstädte liegt am nördlichsten?|Reykjavík|Helsinki|Oslo|Stockholm
+geo|2|Welche Stadt liegt auf zwei Kontinenten?|Istanbul|Athen|Kairo|Moskau
+geo|3|Welches Land hat die meisten Zeitzonen, wenn man Überseegebiete mitzählt?|Frankreich|Russland|USA|China
+geo|2|Welches ist das kleinste Bundesland Deutschlands nach Fläche?|Bremen|Saarland|Hamburg|Berlin
+geo|3|Welches Meer grenzt an kein einziges Land?|Sargassosee|Totes Meer|Rotes Meer|Ostsee
+geo|2|Welches Land hat als einziges eine Flagge, die nicht viereckig ist?|Nepal|Bhutan|Schweiz|Sri Lanka
+geschichte|1|In welchem Jahr fiel die Berliner Mauer?|1989|1987|1990|1991
+geschichte|1|Welches Schiff sank 1912 nach dem Zusammenstoß mit einem Eisberg?|Titanic|Lusitania|Bismarck|Britannic
+geschichte|2|Wer betrat 1969 als zweiter Mensch den Mond?|Buzz Aldrin|Michael Collins|Juri Gagarin|Alan Shepard
+geschichte|2|Welche Stadt wurde 79 nach Christus beim Ausbruch des Vesuvs verschüttet?|Pompeji|Karthago|Troja|Sparta
+geschichte|2|Wer war der erste Kanzler der Bundesrepublik Deutschland?|Konrad Adenauer|Willy Brandt|Ludwig Erhard|Theodor Heuss
+geschichte|2|In welchem Jahr begann der Erste Weltkrieg?|1914|1912|1916|1918
+geschichte|3|Welcher Krieg endete 1648 mit dem Westfälischen Frieden?|Dreißigjähriger Krieg|Siebenjähriger Krieg|Hundertjähriger Krieg|Spanischer Erbfolgekrieg
+geschichte|3|Welcher Krieg gilt mit etwa 40 Minuten als kürzester der Geschichte?|Britisch-Sansibarischer Krieg|Falklandkrieg|Fußballkrieg|Sechstagekrieg
+geschichte|2|Welche Mauer ließen die Römer quer durch Nordengland bauen?|Hadrianswall|Limes|Antoninussäule|Offa's Dyke
+geschichte|3|Wer lebte zeitlich näher an der Mondlandung als am Bau der Cheops-Pyramide?|Kleopatra|Tutanchamun|Ramses II.|Nofretete
+geschichte|2|Welches Land schenkte den USA die Freiheitsstatue?|Frankreich|Großbritannien|Spanien|Italien
+geschichte|2|Wie hieß die Währung in Österreich vor dem Euro?|Schilling|Krone|Gulden|Franken
+geschichte|3|In welchem Jahr zerfiel die Sowjetunion?|1991|1989|1993|1986
+geschichte|3|Welcher US-Präsident war am längsten im Amt?|Franklin D. Roosevelt|Ronald Reagan|Abraham Lincoln|Dwight D. Eisenhower
+geschichte|1|Welches Volk baute die Pyramiden von Gizeh?|Ägypter|Römer|Griechen|Maya
+geschichte|3|Welche Erfindung machte Johannes Gutenberg um 1450 in Europa berühmt?|Buchdruck mit beweglichen Lettern|Schießpulver|Kompass|Mechanische Uhr
+geschichte|3|Wie hieß der erste künstliche Satellit im All?|Sputnik 1|Explorer 1|Wostok 1|Apollo 1
+wissen|1|Welcher Planet ist der größte in unserem Sonnensystem?|Jupiter|Saturn|Neptun|Uranus
+wissen|2|Welcher Planet ist im Durchschnitt der heißeste in unserem Sonnensystem?|Venus|Merkur|Mars|Jupiter
+wissen|1|Welches chemische Zeichen hat Gold?|Au|Go|Ag|Gd
+wissen|2|Welches Gas macht den größten Teil unserer Luft aus?|Stickstoff|Sauerstoff|Kohlendioxid|Argon
+wissen|2|Welches ist das größte Organ des Menschen?|Haut|Leber|Lunge|Darm
+wissen|2|Wie viele Knochen hat ein erwachsener Mensch ungefähr?|206|156|312|426
+wissen|3|Welcher Knochen ist der kleinste im menschlichen Körper?|Steigbügel|Amboss|Kniescheibe|Elle
+wissen|2|Wie lange braucht das Licht von der Sonne zur Erde ungefähr?|8 Minuten|8 Sekunden|8 Stunden|1 Sekunde
+wissen|3|Welches Metall ist bei Raumtemperatur flüssig?|Quecksilber|Blei|Zinn|Natrium
+wissen|2|Aus welchem Element besteht ein Diamant?|Kohlenstoff|Silizium|Calcium|Aluminium
+wissen|2|Wie heißt die kleinste Primzahl?|2|1|3|0
+wissen|3|Welche Blutgruppe gilt bei roten Blutkörperchen als Universalspender?|0 negativ|AB positiv|A negativ|B positiv
+wissen|3|Welche Temperatur ist in Celsius und Fahrenheit gleich?|-40 Grad|0 Grad|-18 Grad|-100 Grad
+wissen|1|Wie nennt man Tiere, die nur Pflanzen fressen?|Herbivoren|Karnivoren|Omnivoren|Insektivoren
+wissen|2|Was misst man mit der Richterskala?|Erdbeben|Windstärke|Lautstärke|Luftdruck
+wissen|3|Welcher Planet in unserem Sonnensystem hat die kürzesten Tage?|Jupiter|Merkur|Erde|Mars
+wissen|2|Welches Vitamin bildet der Körper mit Hilfe von Sonnenlicht?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+wissen|3|Wer stellte die allgemeine Relativitätstheorie auf?|Albert Einstein|Isaac Newton|Max Planck|Niels Bohr
+wissen|2|Wie viele Herzkammern und Vorhöfe hat das menschliche Herz zusammen?|4|2|3|6
+wissen|3|Was untersucht ein Ornithologe?|Vögel|Ohren|Gesteine|Insekten
+natur|1|Welches Tier ist das größte der Erde?|Blauwal|Afrikanischer Elefant|Walhai|Riesenkalmar
+natur|2|Wie viele Herzen hat ein Oktopus?|3|1|2|8
+natur|2|Welches Tier ist an Land am schnellsten?|Gepard|Löwe|Gabelbock|Windhund
+natur|2|Welcher Vogel kann rückwärts fliegen?|Kolibri|Schwalbe|Mauersegler|Spatz
+natur|3|Welche Form hat der Kot von Wombats?|Würfel|Kugel|Spirale|Stern
+natur|2|Welches Säugetier kann aktiv fliegen und nicht nur gleiten?|Fledermaus|Gleithörnchen|Riesengleiter|Kurzkopfgleitbeutler
+natur|2|Wie nennt man eine Gruppe von Wölfen?|Rudel|Herde|Schwarm|Rotte
+natur|3|Welche Farbe hat die Haut eines Eisbären unter dem Fell?|Schwarz|Weiß|Rosa|Grau
+natur|2|Wie viele Beine hat eine Spinne?|8|6|10|12
+natur|3|Bei welchem Tier bekommen die Männchen die Jungen?|Seepferdchen|Pinguin|Känguru|Schnabeltier
+natur|2|Welches Säugetier legt Eier?|Schnabeltier|Biber|Koala|Otter
+natur|2|Wovon ernähren sich Koalas fast nur?|Eukalyptusblätter|Bambus|Früchte|Insekten
+natur|3|Welcher Baum verliert im Winter seine Nadeln?|Lärche|Fichte|Tanne|Kiefer
+natur|3|Was ist eine Banane botanisch gesehen?|Beere|Nuss|Steinfrucht|Hülsenfrucht
+natur|2|Was sammeln Bienen, um daraus Honig zu machen?|Nektar|Harz|Wachs|Sand
+natur|3|Wie heißt das Junge vom Reh?|Kitz|Kalb|Frischling|Welpe
+natur|3|Wie heißt das Junge vom Wildschwein?|Frischling|Kitz|Fohlen|Welpe
+film|1|Wie heißt der Zauberschüler mit der Blitznarbe auf der Stirn?|Harry Potter|Ron Weasley|Draco Malfoy|Neville Longbottom
+film|1|Welche Farbe hat die Pille, die Neo in „Matrix“ nimmt?|Rot|Blau|Grün|Weiß
+film|2|Was unterrichtet Walter White am Anfang von „Breaking Bad“?|Chemie|Physik|Biologie|Mathematik
+film|2|Wer führte bei „Pulp Fiction“ Regie?|Quentin Tarantino|Martin Scorsese|David Fincher|Guy Ritchie
+film|2|Wer spielte den Joker in „The Dark Knight“?|Heath Ledger|Joaquin Phoenix|Jared Leto|Jack Nicholson
+film|2|In welcher Stadt leben die Simpsons?|Springfield|Quahog|South Park|Shelbyville
+film|1|Welches Tier ist Nemo im Film von Pixar?|Clownfisch|Doktorfisch|Goldfisch|Kugelfisch
+film|2|Wie heißt der Schurke mit dem Handschuh voller Steine in „Avengers: Infinity War“?|Thanos|Loki|Ultron|Hela
+film|3|Wer komponierte die Musik zu „Interstellar“?|Hans Zimmer|John Williams|Ennio Morricone|Howard Shore
+film|3|Welcher Film gewann als erster nicht englischsprachiger den Oscar als bester Film?|Parasite|Roma|Tiger & Dragon|Das Leben der Anderen
+film|2|Wie heißt der Drache in „Der Hobbit“?|Smaug|Drogon|Fuchur|Norbert
+film|2|Wie heißt der Kontinent, auf dem der größte Teil von „Game of Thrones“ spielt?|Westeros|Mittelerde|Tamriel|Narnia
+film|2|Welche Netflix-Serie spielt in der deutschen Kleinstadt Winden?|Dark|Barbaren|How to Sell Drugs Online (Fast)|1899
+film|2|Welche Maske tragen die Bankräuber in „Haus des Geldes“?|Salvador Dalí|Guy Fawkes|Pablo Picasso|Anonymer Clown
+film|2|Wie heißt das Restaurant von Mr. Krabs in „SpongeBob“?|Krosse Krabbe|Abfalleimer|Goldene Muschel|Bikini Burger
+film|3|In welchem Anime sucht Monkey D. Ruffy den größten Schatz?|One Piece|Naruto|Bleach|Dragon Ball
+film|2|Welchen Gegenstand benutzt Light Yagami im Anime „Death Note“?|Notizbuch|Schwert|Maske|Spielkarte
+film|2|Wer spielt Jack Sparrow in „Fluch der Karibik“?|Johnny Depp|Orlando Bloom|Brad Pitt|Hugh Jackman
+film|3|Welcher Schauspieler sprach im Original Darth Vader?|James Earl Jones|David Prowse|Alec Guinness|Morgan Freeman
+musik|1|Aus welcher Stadt kamen die Beatles?|Liverpool|London|Manchester|Dublin
+musik|2|Welche Band veröffentlichte „Bohemian Rhapsody“?|Queen|Pink Floyd|Led Zeppelin|The Who
+musik|2|Wie hieß der Sänger von Nirvana?|Kurt Cobain|Dave Grohl|Eddie Vedder|Chris Cornell
+musik|2|Wie viele Saiten hat eine normale Gitarre?|6|4|5|8
+musik|2|Wie viele Tasten hat ein normales Klavier?|88|76|64|100
+musik|3|Welcher Komponist wurde taub und schrieb trotzdem weiter?|Beethoven|Mozart|Bach|Schubert
+musik|2|Wie heißt Eminem mit bürgerlichem Namen?|Marshall Mathers|Curtis Jackson|Shawn Carter|Calvin Broadus
+musik|2|Aus welchem Land kommt die Band ABBA?|Schweden|Norwegen|Dänemark|Finnland
+musik|2|Mit welchem Lied gewann Lena 2010 den Eurovision Song Contest?|Satellite|Taken by a Stranger|Rise Like a Phoenix|Euphoria
+musik|2|Wer gewann 2014 für Österreich den Eurovision Song Contest?|Conchita Wurst|Udo Jürgens|Cesár Sampson|Nathan Trent
+musik|3|Wer landete mit „Rock Me Amadeus“ auf Platz 1 in den USA?|Falco|Peter Schilling|Opus|Rainhard Fendrich
+musik|3|Welches Instrument spielte Jimi Hendrix vor allem?|E-Gitarre|Bass|Schlagzeug|Orgel
+musik|2|Welches Album von Michael Jackson gilt als das meistverkaufte aller Zeiten?|Thriller|Bad|Dangerous|Off the Wall
+musik|2|Wie heißt das maskierte französische Duo hinter „One More Time“?|Daft Punk|Justice|Air|Cassius
+gaming|1|Wie heißt der Klempner mit der roten Mütze von Nintendo?|Mario|Luigi|Wario|Toad
+gaming|1|Welches Monster explodiert in Minecraft, wenn es dir nahe kommt?|Creeper|Zombie|Enderman|Skelett
+gaming|2|Woraus baut man in Minecraft ein Netherportal?|Obsidian|Bedrock|Netherrack|Diamant
+gaming|2|In welcher fiktiven Stadt spielt GTA V?|Los Santos|Vice City|Liberty City|San Fierro
+gaming|2|Wie heißt die Prinzessin in „The Legend of Zelda“?|Zelda|Link|Peach|Epona
+gaming|2|Welches Pokémon hat die Nummer 25 im Pokédex?|Pikachu|Bisasam|Glumanda|Evoli
+gaming|3|Welches Spiel hat sich weltweit am häufigsten verkauft?|Minecraft|GTA V|Wii Sports|Fortnite
+gaming|2|Wie heißt der Hexer, den man in „The Witcher 3“ spielt?|Geralt|Vesemir|Lambert|Rittersporn
+gaming|2|Welches Studio entwickelte „Half-Life“ und „Portal“?|Valve|Blizzard|id Software|Bethesda
+gaming|2|Wer programmierte die erste Version von Minecraft?|Markus Persson|Gabe Newell|John Carmack|Jens Bergensten
+gaming|3|Wie heißt die KI, die dich in „Portal“ durch die Testkammern schickt?|GLaDOS|SHODAN|Cortana|HAL 9000
+gaming|2|Wie viele Spieler starten in einer normalen Runde Fortnite Battle Royale?|100|50|60|150
+gaming|2|Wie viele Spieler hat ein Team in League of Legends?|5|4|6|3
+gaming|3|Aus welchem Land kommt der Erfinder von Tetris?|Russland|Japan|USA|Polen
+gaming|3|Wie hieß die erste Heimkonsole von Sony?|PlayStation|Dreamcast|Saturn|Walkman
+gaming|3|Welche Reihe spielt in Regionen wie Himmelsrand und Morrowind?|The Elder Scrolls|Dark Souls|Dragon Age|Gothic
+technik|1|Wofür steht die Abkürzung „WWW“?|World Wide Web|World Web Window|Wide World Web|Web Wide World
+technik|2|Wie viele Bit hat ein Byte?|8|4|16|10
+technik|1|Welche Firma steckt hinter dem Betriebssystem Android?|Google|Samsung|Apple|Nokia
+technik|2|Welche Farben mischt ein Bildschirm?|Rot, Grün, Blau|Rot, Gelb, Blau|Cyan, Magenta, Gelb|Schwarz, Weiß, Grau
+technik|2|In welchem Jahr kam das erste iPhone auf den Markt?|2007|2005|2009|2010
+technik|2|Wie heißt das Maskottchen von Linux, ein Pinguin?|Tux|Pingu|Skipper|Bit
+technik|3|Wer schrieb den ersten Linux-Kernel?|Linus Torvalds|Richard Stallman|Bill Gates|Dennis Ritchie
+technik|2|Welche dieser Endungen gehört zu einer Bilddatei?|.png|.mp3|.exe|.csv
+technik|3|Wofür steht „CPU“?|Central Processing Unit|Computer Power Unit|Core Program Utility|Central Print Unit
+technik|3|Was zeigt der HTTP-Fehler 404 an?|Seite nicht gefunden|Zugriff verboten|Server überlastet|Weiterleitung
+technik|3|Wer baute mit dem Z3 einen der ersten funktionierenden Computer der Welt?|Konrad Zuse|Alan Turing|Charles Babbage|John von Neumann
+technik|2|Welche Firma kaufte 2014 WhatsApp?|Facebook|Google|Apple|Microsoft
+technik|2|Welche Zahl ist 101 im Binärsystem, wenn man sie dezimal schreibt?|5|3|6|101
+sport|1|Wie viele Spieler einer Fußballmannschaft stehen beim Anpfiff auf dem Feld?|11|10|9|12
+sport|2|In welchem Land fand die Fußball-WM 2014 statt, die Deutschland gewann?|Brasilien|Südafrika|Russland|Argentinien
+sport|3|Wer schoss das Siegtor im WM-Finale 2014?|Mario Götze|Thomas Müller|Miroslav Klose|Toni Kroos
+sport|2|Wie viele Ringe hat das olympische Symbol?|5|4|6|7
+sport|2|Wie lang ist ein Marathon ungefähr?|42,2 km|40 km|45 km|50 km
+sport|3|Wie viele Punkte zählt ein Touchdown im American Football ohne Zusatzpunkt?|6|7|3|5
+sport|2|In welcher Sportart gibt es den Begriff „Albatros“?|Golf|Tennis|Segeln|Badminton
+sport|2|Mit welcher Zahl beginnt man beim Darts meistens ein Spiel und zählt herunter?|501|180|1001|250
+sport|3|Welches Land gewann die erste Fußball-WM 1930?|Uruguay|Brasilien|Italien|Argentinien
+sport|2|Wie heißt das Turnier mit Rasenplätzen in London?|Wimbledon|Roland Garros|US Open|Australian Open
+sport|3|Wer hält den Weltrekord über 100 Meter mit 9,58 Sekunden?|Usain Bolt|Carl Lewis|Tyson Gay|Yohan Blake
+sport|2|Welche Gürtelfarbe trägt man im Judo mit dem ersten Dan?|Schwarz|Braun|Grün|Blau
+essen|1|Aus welcher Frucht wird Guacamole gemacht?|Avocado|Limette|Gurke|Olive
+essen|2|Woraus besteht Tofu?|Sojabohnen|Kichererbsen|Reis|Weizen
+essen|2|Aus welchem Land kommt der Feta mit geschützter Herkunft?|Griechenland|Türkei|Bulgarien|Zypern
+essen|2|Welches Gewürz ist nach Gewicht das teuerste?|Safran|Vanille|Kardamom|Zimt
+essen|2|Was ist die Hauptzutat von Hummus?|Kichererbsen|Linsen|Weiße Bohnen|Sesam
+essen|2|Aus welchem Tier wird ein echtes Wiener Schnitzel gemacht?|Kalb|Schwein|Pute|Huhn
+essen|3|Welche Nuss steckt im klassischen Marzipan?|Mandel|Haselnuss|Walnuss|Pistazie
+essen|3|Was macht Chilis scharf?|Capsaicin|Koffein|Piperin|Menthol
+essen|2|Aus welcher Stadt kommt die Sachertorte?|Wien|Salzburg|München|Budapest
+essen|3|Welches Lebensmittel verdirbt praktisch nicht, wenn man es trocken und luftdicht lagert?|Honig|Milch|Brot|Butter
+essen|2|Aus welchem Getreide wird klassisches Popcorn gemacht?|Mais|Weizen|Reis|Gerste
+sprache|2|Welche Sprache hat weltweit die meisten Muttersprachler?|Mandarin-Chinesisch|Englisch|Spanisch|Hindi
+sprache|2|Welche Sprache spricht man in Brasilien?|Portugiesisch|Spanisch|Brasilianisch|Französisch
+sprache|2|Was bedeutet das japanische Wort „Karaoke“ sinngemäß?|Leeres Orchester|Lautes Singen|Fröhliche Nacht|Schiefe Stimme
+sprache|3|Wie nennt man ein Wort, das vorwärts und rückwärts gleich ist?|Palindrom|Anagramm|Synonym|Homonym
+sprache|2|Welches Wort ist richtig geschrieben?|Rhythmus|Rythmus|Rhytmus|Rhithmus
+sprache|2|Welches Wort ist richtig geschrieben?|Portemonnaie|Portmonnaie|Portemonaie|Portemonnai
+sprache|3|Wie heißt der Plural von „Atlas“ (Kartenbuch)?|Atlanten|Atlasen|Atlantis|Atli
+sprache|2|Wer schrieb „Faust“?|Goethe|Schiller|Kafka|Lessing
+sprache|3|Wer schrieb „Die Verwandlung“, in der ein Mann als Ungeziefer aufwacht?|Franz Kafka|Hermann Hesse|Thomas Mann|Stefan Zweig
+sprache|2|Was heißt „carpe diem“?|Nutze den Tag|Ruhe in Frieden|Ich kam, ich sah|Durch die Nacht
+kurios|3|Welches Tier ist das Nationaltier Schottlands?|Einhorn|Schaf|Seeadler|Dachs
+kurios|3|Welche Farbe hatten Karotten in Europa vor dem 17. Jahrhundert oft?|Violett und gelb|Knallorange|Blau|Schwarz-weiß
+kurios|2|Wie viele Augen hat ein normaler Spielwürfel insgesamt?|21|18|20|24
+kurios|2|Was ergeben gegenüberliegende Seiten eines normalen Würfels zusammen?|7|6|8|5
+kurios|3|Wie viele Felder hat ein Schachbrett?|64|72|81|100
+kurios|3|Welcher Monat hat 28 Tage?|Alle|Nur Februar|Keiner|Februar und März
+kurios|2|Welche Schachfigur darf über andere springen?|Springer|Läufer|Turm|Dame
+kurios|3|Wie heißt die Angst vor Spinnen?|Arachnophobie|Klaustrophobie|Akrophobie|Agoraphobie
+kurios|2|Wie viele Karten hat ein Skatblatt?|32|36|52|24
+kurios|3|Welche dieser Zahlen kommt beim klassischen Roulette in Europa nicht vor?|37|0|36|13
+kurios|3|Wie viele Jahre feiert man bei einer goldenen Hochzeit?|50|25|40|60
