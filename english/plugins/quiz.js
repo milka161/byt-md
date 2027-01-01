@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const { command } = require('../lib/command'), { games, open, end } = require('./games');
 const { Say, buffer, card, fmt } = require('../lib/util'), S = require('../lib/style'), C = require('../config'), db = require('../lib/db');
 const B = require('../lib/buttons'), songs = require('../lib/songs'), pokemon = require('../lib/pokemon'), K = require('../lib/cards');
-const cat = 'Games', L = ['A', 'B', 'C', 'D'], SONG_SEC = 40;
+const cat = 'Games', L = ['A', 'B', 'C', 'D'], SONG_SEC = 60;
 let no = 0;
 const buttonsOn = () => db.data.settings.buttons !== 'off';
 const free = m => { if (games.has(m.chat)) throw new Say('🎮 *A game is already running here.* (.stopgame)'); };
@@ -34,7 +34,7 @@ async function start(m, conn, { title, options, right, prize, sec, again, againT
     try {
         if (before) await before();
         const s = await post(conn, m.chat, { text: `${title}\n\n${options.map((o, i) => `*${L[i]}* ${o}`).join('\n')}\n\n⏱️ ${sec} s · 💰 ${fmt(prize)}`, image, buttons: options.map((o, i) => ({ id: `${id}:${L[i]}`, text: `${L[i]} ${o}` })) });
-        if (games.get(m.chat) === g) g.key = s?.key; else if (s?.key) await conn.sendMessage(m.chat, { delete: s.key }).catch(() => {});
+        if (games.get(m.chat) === g) { g.key = s?.key; g.restart(); } else if (s?.key) await conn.sendMessage(m.chat, { delete: s.key }).catch(() => {});
         return s;
     } catch (e) { if (games.get(m.chat) === g) end(m); throw e; }
 }
@@ -52,7 +52,7 @@ function next(chat, k) {
 command({ name: 'quiz', alias: ['trivia'], usage: '[topic]', desc: 'Quiz question with four answers', category: cat }, async (m, { conn, text, prefix: p }) => {
     const k = songs.plain(text); if (k && !Object.hasOwn(NAMES, k)) throw new Say(`❓ *QUIZ*\n\n${Object.entries(NAMES).map(([x, n]) => `- ${p}quiz ${x} (${n.split(' ').slice(1).join(' ')})`).join('\n')}\n\n*${p}quiz* mixes all topics.`);
     free(m); const x = next(m.chat, k), options = songs.mix(x.a);
-    return start(m, conn, { title: `❓ *QUIZ* · ${NAMES[x.k] || x.k} · ${'⭐'.repeat(x.lvl)}\n\n${x.q}`, options, right: options.indexOf(x.a[0]), prize: [100, 200, 350][x.lvl - 1], sec: 30, again: `${p}quiz${k ? ` ${k}` : ''}`, againText: 'Next question' });
+    return start(m, conn, { title: `❓ *QUIZ* · ${NAMES[x.k] || x.k} · ${'⭐'.repeat(x.lvl)}\n\n${x.q}`, options, right: options.indexOf(x.a[0]), prize: [100, 200, 350][x.lvl - 1], sec: 60, again: `${p}quiz${k ? ` ${k}` : ''}`, againText: 'Next question' });
 });
 
 // ── .songquiz ──
@@ -85,7 +85,7 @@ command({ name: 'guesspokemon', alias: ['whosthatpokemon', 'pokequiz'], usage: '
         free(m); used.add(r.mon.id); if (used.size > 60) used.delete(used.values().next().value); played.set(key, used); if (played.size > 300) played.delete(played.keys().next().value);
         const options = songs.mix(r.options), right = [r.mon.name].map(songs.plain);
         return await start(m, conn, {
-            title: `⚡ *GUESS POKEMON*${gen ? ` · Generation ${gen}` : ''}`, options: options.map(o => o.name), right: options.indexOf(r.mon), prize: 150, sec: 30, image, accept: t => right.includes(songs.plain(t)),
+            title: `⚡ *GUESS POKEMON*${gen ? ` · Generation ${gen}` : ''}`, options: options.map(o => o.name), right: options.indexOf(r.mon), prize: 150, sec: 60, image, accept: t => right.includes(songs.plain(t)),
             again: `${p}guesspokemon${gen ? ` ${gen}` : ''}`, againText: 'Next Pokémon', result: async () => ({ image: await card(() => K.pokemon({ pic: r.pic, name: r.mon.name })) }),
         });
     } finally { loading.delete(key); }

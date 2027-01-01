@@ -178,3 +178,10 @@ test('YouTube 403: new try, a clear message after three', async () => {
     const err = console.error; console.error = () => {};
     try { ytFail = 3; ytRuns = 0; assert.ok((await say('.play x', { from: fresh() })).out.some(o => o.audio)); assert.equal(ytRuns, 3); ytFail = 9; ytRuns = 0; assert.match((await say('.play x', { from: fresh() })).text, /blocking right now/); assert.equal(ytRuns, 3); } finally { ytFail = 0; console.error = err; }
 });
+test('Game time starts again after every move', async t => {
+    const { games } = require('../plugins/games'), a = fresh(), b = fresh(); for (const x of games.values()) clearTimeout(x.timer); games.clear();
+    t.mock.timers.enable({ apis: ['setTimeout'] });
+    await say('.ttt', { from: a, mention: [b] }); t.mock.timers.tick(290e3); await say('5', { from: a }); t.mock.timers.tick(290e3); assert.ok(games.get(G), 'still running');
+    await say('1', { from: b }); await say('1', { from: a }); t.mock.timers.tick(299e3); assert.ok(games.get(G)); t.mock.timers.tick(2e3); assert.ok(!games.get(G), 'over after 5 minutes without a move');
+    await say('.ttt', { from: a }); await say('.stopgame', { from: a }); t.mock.timers.tick(400e3); assert.ok(!games.get(G)); t.mock.timers.reset();
+});

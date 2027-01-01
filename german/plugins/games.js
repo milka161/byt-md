@@ -5,11 +5,15 @@ const { pick, rand, Say, fmt, target, at, json, card, avatar } = require('../lib
 const K = require('../lib/cards'), { nameOf } = require('../lib/names');
 const cat = 'Spiele', games = new Map();                                  // ein Spiel pro Chat; Antworten kommen ohne Prefix
 const win = (uid, n) => { const u = db.user(uid); u.coins += n; u.xp += Math.round(n / 5); db.save(); return `💰 +${fmt(n)}`; };
-function open(m, conn, g, sec = 60) {
+function open(m, conn, g, sec = 120) {
     if (games.has(m.chat)) throw new Say('🎮 *Hier läuft schon ein Spiel.* (.stopgame)');
     games.set(m.chat, Object.assign(g, { by: m.uid, conn, chat: m.chat, seen: 0 }));
-    const reply = m.reply; m.reply = async (text, extra) => { g.title = text.split('\n')[0]; g.now = text.split('\n').slice(1).filter(l => !l.startsWith('⏱️')).join('\n').trim(); if (g.card) return show(g, text.split('\n').slice(1).join('\n').trim(), extra); const s = await reply(text, extra); g.key = s?.key; g.t = Date.now(); return s; };
-    g.timer = setTimeout(() => { if (games.get(m.chat) !== g) return; games.delete(m.chat); show(g, `⏰ *Zeit abgelaufen!*${g.solution ? `\n✅ ${g.solution}` : ''}`).catch(() => {}); }, sec * 1000); g.timer.unref();
+    const reply = m.reply; m.reply = async (text, extra) => { g.title = text.split('\n')[0]; g.now = text.split('\n').slice(1).filter(l => !l.startsWith('⏱️')).join('\n').trim(); const s = g.card ? await show(g, text.split('\n').slice(1).join('\n').trim(), extra) : await reply(text, extra); if (!g.card) { g.key = s?.key; g.t = Date.now(); } g.restart(); return s; };
+    g.restart = () => {                                                       // die Zeit zählt ab jedem Zug und ab dem Absenden neu
+        clearTimeout(g.timer); if (games.get(m.chat) !== g) return;
+        g.timer = setTimeout(() => { if (games.get(m.chat) !== g) return; games.delete(m.chat); show(g, `⏰ *Zeit abgelaufen!*${g.solution ? `\n✅ ${g.solution}` : ''}`).catch(() => {}); }, sec * 1000); g.timer.unref();
+    };
+    g.restart();
 }
 /** Spielstand zeigen: Text wird bearbeitet, bei Bildern kommt das neue und das alte verschwindet.
  *  Ist die Nachricht im Chat schon weit oben oder zu alt zum Bearbeiten, wird sie unten neu geschickt. */
@@ -30,10 +34,10 @@ command({ name: 'math', alias: ['mates'], usage: '[easy|medium|hard]', desc: 'Ko
     const [max, ops, prize] = { hard: [99, '+-*', 400], medium: [60, '+-*', 200] }[args[0]] || [20, '+-', 80], o = pick([...ops]);
     let a = rand(2, max), b = rand(2, o === '*' ? Math.min(max, 20) : max); if (o === '-' && b > a) [a, b] = [b, a];
     const r = o === '+' ? a + b : o === '-' ? a - b : a * b;
-    open(m, conn, { solution: String(r), try: t => (/^-?\d+$/.test(t) && +t === r ? prize : 0) }, 30); return m.reply(`🧮 *MATH*\n\n*${a} ${o === '*' ? '×' : o} ${b} = ?*\n⏱️ 30 Sek. · 💰 ${prize}`);
+    open(m, conn, { solution: String(r), try: t => (/^-?\d+$/.test(t) && +t === r ? prize : 0) }, 60); return m.reply(`🧮 *MATH*\n\n*${a} ${o === '*' ? '×' : o} ${b} = ?*\n⏱️ 60 Sek. · 💰 ${prize}`);
 });
-command({ name: 'guess', alias: ['zahl'], desc: 'Zahl raten (1–100)', category: cat }, (m, { conn }) => { const n = rand(1, 100); let c = 0; open(m, conn, { solution: String(n), try: t => { if (!/^\d{1,3}$/.test(t)) return 0; c++; return +t === n ? Math.max(50, 300 - c * 25) : +t < n ? '⬆️ *Höher*' : '⬇️ *Tiefer*'; } }, 120); return m.reply('🔢 *GUESS*\n\nZahl zwischen *1* und *100*.'); });
-const QA = (name, alias, desc, icon, list) => command({ name, alias, desc, category: cat }, (m, { conn }) => { const [q, ...a] = pick(list); open(m, conn, { solution: a[0], try: t => (a.some(x => same(t) === same(x)) ? 150 : 0) }); return m.reply(`${icon} *${name.toUpperCase()}*\n\n${q}\n⏱️ 60 Sek. · 💰 150`); });
+command({ name: 'guess', alias: ['zahl'], desc: 'Zahl raten (1–100)', category: cat }, (m, { conn }) => { const n = rand(1, 100); let c = 0; open(m, conn, { solution: String(n), try: t => { if (!/^\d{1,3}$/.test(t)) return 0; c++; return +t === n ? Math.max(50, 300 - c * 25) : +t < n ? '⬆️ *Höher*' : '⬇️ *Tiefer*'; } }, 180); return m.reply('🔢 *GUESS*\n\nZahl zwischen *1* und *100*.'); });
+const QA = (name, alias, desc, icon, list) => command({ name, alias, desc, category: cat }, (m, { conn }) => { const [q, ...a] = pick(list); open(m, conn, { solution: a[0], try: t => (a.some(x => same(t) === same(x)) ? 150 : 0) }); return m.reply(`${icon} *${name.toUpperCase()}*\n\n${q}\n⏱️ 120 Sek. · 💰 150`); });
 QA('riddle', ['acertijo', 'rätsel'], 'Rätsel', '🧩', [['Was wird nasser, je mehr es trocknet?', 'Handtuch', 'Das Handtuch', 'Ein Handtuch'], ['Was hat Zähne, kann aber nicht beißen?', 'Kamm', 'Ein Kamm', 'Säge', 'Zahnrad'], ['Was gehört dir, aber andere benutzen es öfter als du?', 'Name', 'Dein Name', 'Mein Name'], ['Was hat ein Bett, schläft aber nie?', 'Fluss', 'Ein Fluss'], ['Welcher Peter macht am meisten Krach?', 'Trompeter', 'Der Trompeter'], ['Was hat vier Beine und kann nicht laufen?', 'Tisch', 'Ein Tisch', 'Stuhl'], ['Was geht durch die Tür, ohne sie zu öffnen?', 'Schlüsselloch', 'Luft', 'Geräusch'], ['Je mehr man davon wegnimmt, desto größer wird es. Was ist das?', 'Loch', 'Ein Loch'], ['Was fällt, ohne sich zu verletzen?', 'Regen', 'Der Regen', 'Schnee'], ['Welcher Hahn kräht nicht?', 'Wasserhahn', 'Der Wasserhahn', 'Zapfhahn'], ['Was hat Städte, aber keine Häuser, und Flüsse, aber kein Wasser?', 'Landkarte', 'Karte', 'Eine Landkarte'], ['Welche Schlange ist nicht giftig, nervt aber?', 'Warteschlange']]);
 QA('flag', ['flagge'], 'Flagge erraten', '🏳️', [['🇯🇵', 'Japan'], ['🇧🇷', 'Brasilien'], ['🇨🇦', 'Kanada'], ['🇵🇹', 'Portugal'], ['🇰🇷', 'Südkorea'], ['🇲🇽', 'Mexiko'], ['🇳🇴', 'Norwegen'], ['🇬🇷', 'Griechenland'], ['🇪🇬', 'Ägypten'], ['🇦🇷', 'Argentinien'], ['🇭🇷', 'Kroatien'], ['🇫🇮', 'Finnland'], ['🇮🇳', 'Indien'], ['🇿🇦', 'Südafrika'], ['🇻🇳', 'Vietnam'], ['🇯🇲', 'Jamaika'], ['🇳🇵', 'Nepal'], ['🇸🇰', 'Slowakei'], ['🇺🇦', 'Ukraine'], ['🇹🇭', 'Thailand']]);
 const W = 'computer schmetterling fahrrad regenbogen schokolade flugzeug bibliothek pinguin vulkan gitarre feuerwehr krankenhaus wasserfall kaktus roboter trampolin schildkröte weihnachten labyrinth elefant tastatur marmelade gewitter astronaut'.split(' ');
@@ -62,7 +66,7 @@ on('message', async m => {
     const r = g.try(t, m); if (r === 0) return; const extra = g.mentions ? { mentions: g.mentions } : {};
     if (typeof r === 'string' && r.startsWith('❌')) { await m.react('❌'); return true; }
     if (r === null) { end(m); await show(g, `💀 *Verloren!*\n✅ ${g.solution}`); } else if (typeof r === 'number') { end(m); await m.react('🎉'); await show(g, `🎉 *${m.pushName}* hat es!\n✅ ${g.solution}\n${win(m.uid, r)}`); }
-    else if (r.over) { end(m); await show(g, r.text, extra); } else if (r.prize) { end(m); await m.react('🎉'); await show(g, `${r.text ? `${r.text}\n\n` : ''}🏆 *${m.pushName} gewinnt!*\n${win(m.uid, r.prize)}`, extra); } else await show(g, r, extra, false);
+    else if (r.over) { end(m); await show(g, r.text, extra); } else if (r.prize) { end(m); await m.react('🎉'); await show(g, `${r.text ? `${r.text}\n\n` : ''}🏆 *${m.pushName} gewinnt!*\n${win(m.uid, r.prize)}`, extra); } else { g.restart(); await show(g, r, extra, false); g.restart(); }
     return true;
 });
 const bet = (m, a, p, n) => { const u = db.user(m.uid), b = /^all$/i.test(a || '') ? Math.min(u.coins, u.endless ? 1e6 : u.coins) : /^\d{1,12}$/.test(a || '') ? +a : 0; if (!b) throw new Say(`🎰 *${p}${n} <einsatz>*\n💰 ${fmt(u.coins)}`); if (b > u.coins) throw new Say(`❌ *Zu wenig Coins.* (${fmt(u.coins)})`); return [u, b]; };
